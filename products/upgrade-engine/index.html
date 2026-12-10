@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Upgrade Engine: safe self-improvement for AI agents</title>
+<meta name="description" content="MCP server for AI agent self-improvement. Proposes, sandboxes, evaluates and applies changes safely. Full rollback. In development; not for sale yet.">
+<meta name="theme-color" content="#000c1d">
+<link rel="canonical" href="https://morrisonsaisolutions.ie/products/upgrade-engine/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Morrisons AI Solutions">
+<meta property="og:title" content="Upgrade Engine: safe self-improvement for AI agents">
+<meta property="og:description" content="MCP server for AI agent self-improvement. Proposes, sandboxes, evaluates and applies changes safely. Full rollback. In development; not for sale yet.">
+<meta property="og:url" content="https://morrisonsaisolutions.ie/products/upgrade-engine/">
+<meta property="og:image" content="https://morrisonsaisolutions.ie/assets/share-upgrade-engine.jpg">
+<meta property="og:locale" content="en_IE">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Upgrade Engine: in development, not for sale yet, beside a glowing brain and a chrome M.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Upgrade Engine: safe self-improvement for AI agents">
+<meta name="twitter:description" content="MCP server for AI agent self-improvement. Proposes, sandboxes, evaluates and applies changes safely. Full rollback. In development; not for sale yet.">
+<meta name="twitter:image" content="https://morrisonsaisolutions.ie/assets/share-upgrade-engine.jpg">
+<meta name="twitter:image:alt" content="Upgrade Engine: in development, not for sale yet, beside a glowing brain and a chrome M.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://morrisonsaisolutions.ie/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Products",
+      "item": "https://morrisonsaisolutions.ie/products/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Upgrade Engine",
+      "item": "https://morrisonsaisolutions.ie/products/upgrade-engine/"
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/assets/analytics-v1.css">
+<script defer src="/assets/analytics-v3.js"></script>
+<link rel="stylesheet" href="/assets/style.css?v=388b02f02b">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/logo-68.webp" alt="" width="34" height="34"><span>Morrisons AI Solutions</span></a>
+    <nav aria-label="Main"><ul><li><a href="/">Home</a></li><li class="has-sub"><a href="/products/" aria-current="page">Products</a><ul class="sub" aria-label="Our products"><li><a href="/products/vaultic/"><strong>Vaultic</strong><small>Helps your AI remember · Available now</small></a></li><li><a href="/products/repository-intelligence/"><strong>Repository Intelligence</strong><small>Understand a software project · In development</small></a></li><li><a href="/products/build-intelligence/"><strong>Build Intelligence</strong><small>Check software changes · Design stage</small></a></li><li><a href="/products/upgrade-engine/"><strong>Upgrade Engine</strong><small>Self-improving AI agents · In development</small></a></li></ul></li><li><a href="/benchmarks/">Benchmarks</a></li><li><a href="/about/">About</a></li><li><a href="/support/">Support</a></li></ul></nav>
+    <a class="btn btn-sm nav-cta" href="/products/">Explore products</a>
+  </div>
+</header>
+<main id="main">
+<div class="wrap page-banner"><div class="hero-art"><img src="/assets/banner-slim.webp" width="1600" height="300" alt="Morrisons AI Solutions: intelligence today, a brighter tomorrow" fetchpriority="high" decoding="async"></div></div>
+<header class="wrap page-head">
+  <p class="eyebrow">Product &middot; not for sale yet</p>
+  <h1>Upgrade Engine</h1>
+  <p class="lead">An MCP server that gives an AI agent the tools to safely propose, test and apply improvements to itself &mdash; with sandboxing, deterministic evaluation and full rollback. The agent stays in control; every change has to pass a gate before it sticks.</p>
+  <p><span class="status status-dev">In development</span></p>
+</header>
+
+<section class="wrap" aria-labelledby="what-h">
+  <h2 id="what-h">What it is</h2>
+  <p class="section-intro">Most AI agents run the same way every time. Upgrade Engine gives an agent the tools to get better at the work it actually does &mdash; proposing changes to its own prompts, tools and memory, testing them in a sandbox, and keeping only what improves things.</p>
+  <div class="grid">
+    <div class="card"><h3>Propose, test, keep</h3><p>The agent proposes an upgrade, runs it in an isolated sandbox, and a deterministic evaluator scores the result. If it is not better, it is discarded. If it is, it is applied and logged.</p></div>
+    <div class="card"><h3>Full rollback</h3><p>Every applied change is versioned. If something goes wrong, the agent can roll back to any previous state. Nothing is ever irreversibly overwritten.</p></div>
+    <div class="card"><h3>Safe by design</h3><p>Sandboxes run with no network access and a strict resource budget. The upgrade engine cannot modify itself without passing its own evaluation gate first.</p></div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="how-h">
+  <h2 id="how-h">How it works</h2>
+  <p class="section-intro">Four stages, each one auditable.</p>
+  <ol class="plain">
+    <li><strong>Propose.</strong> The agent generates an upgrade proposal &mdash; a change to a prompt, a tool definition, a memory entry, or a piece of code. The proposal is stored before anything is run.</li>
+    <li><strong>Sandbox.</strong> The proposal runs in an isolated environment with its own resource limits and no network access. Output is captured and stored.</li>
+    <li><strong>Evaluate.</strong> A deterministic evaluator scores the sandbox output against the current baseline. The score and the evidence are stored.</li>
+    <li><strong>Apply or discard.</strong> If the score improves on the baseline, the change is applied and versioned. If not, it is discarded. The agent can query the full audit log at any time.</li>
+  </ol>
+</section>
+
+<section class="wrap" aria-labelledby="today-h">
+  <h2 id="today-h">Where it is today</h2>
+  <div class="two-col">
+    <div>
+      <h3>Built</h3>
+      <ul class="plain">
+        <li>Proposal, sandbox, evaluation and apply pipeline.</li>
+        <li>Full rollback and version history.</li>
+        <li>Audit log with signed receipts.</li>
+        <li>Rate limiting, input validation and sandboxed execution.</li>
+        <li>Drive loop for autonomous improvement cycles.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Not yet</h3>
+      <ul class="plain">
+        <li>Packaged for distribution.</li>
+        <li>Documentation and setup guide.</li>
+        <li>A release date or a price. We will not guess at either.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="note"><strong>Want to hear when it is ready?</strong> Write to <a href="mailto:morrisonsaisolutions@gmail.com">morrisonsaisolutions@gmail.com</a> and we will let you know.</div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>&copy; 2026 Morrisons AI Solutions. <a href="mailto:morrisonsaisolutions@gmail.com">morrisonsaisolutions@gmail.com</a><br><span class="foot-tag">Intelligence today &middot; A brighter tomorrow</span><br><a href="https://auraplusplus.com/" target="_blank" rel="noopener noreferrer">Featured on Aura++</a></div>
+    <ul aria-label="Legal"><li><a href="/legal/eula/">End user licence</a></li><li><a href="/legal/privacy/">Privacy policy</a></li><li><a href="/legal/refund/">Refund policy</a></li><li><a href="/legal/notice/">Legal notice</a></li></ul>
+  </div>
+  <div class="wrap"><button type="button" data-analytics-settings>Analytics preferences</button></div>
+</footer>
+</body>
+</html>
