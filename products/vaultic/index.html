@@ -110,7 +110,7 @@
     <div><span class="price">€135<small>one-off</small></span><ul><li>No Vaultic subscription</li><li>All 0.x updates included</li><li><a href="/legal/refund/">14-day refund policy</a></li></ul></div>
     <div><a class="btn" href="https://morrisonai.gumroad.com/l/wwrjzs">Buy now, €135</a><p class="updated">Includes applicable tax. Secure checkout through Gumroad.</p></div>
   </div>
-  <p class="compatibility-note"><strong>Linux only.</strong> You need an AI app that supports MCP (a way to connect extra tools), and you need to set it up. Installation needs internet access. Windows is planned; macOS is untested.</p>
+  <p class="compatibility-note"><strong>Linux and Windows.</strong> You need an AI app that supports MCP (a way to connect extra tools), and you need to set it up. Installation needs internet access. macOS is untested.</p>
 </header>
 
 <section class="wrap" aria-labelledby="benefit-h">
@@ -152,7 +152,7 @@
   <h2 id="setup-h">Download. Connect. Make it yours.</h2>
   <ol class="plain">
     <li><strong>Download Vaultic 0.1.5</strong> from your Gumroad purchase. The package includes the embedding model, Agent Manual and reference hooks.</li>
-    <li><strong>Install using the included instructions.</strong> Use Python 3.12+ with SQLite 3.51.3+. The supplied Linux instructions use <code>uv</code> and Python 3.13; check the actual SQLite version before starting.</li>
+    <li><strong>Install using the included instructions.</strong> Use Python 3.12+ with SQLite 3.51.3+. Separate instructions are included for Linux and Windows, both using <code>uv</code> and Python 3.13; check the actual SQLite version before starting.</li>
     <li><strong>Give the manual to your agent.</strong> Let it help connect Vaultic and configure capture and recall for your host. Apply any required host approvals.</li>
     <li><strong>Try a fresh-session recall.</strong> Save a harmless test fact, open a new session and ask for it. Verify the result before relying on the workflow.</li>
   </ol>
@@ -191,7 +191,7 @@
       <li>Your client may send retrieved context to its model provider. External embedding APIs send content to the provider you choose.</li>
     </ul><p><a href="/legal/privacy/">Read the privacy policy &rarr;</a></p></div>
     <div id="limits"><h3>Compatibility and limits</h3><ul class="plain">
-      <li>Developed and tested on Linux. Windows is planned; macOS is untested.</li>
+      <li>Developed and tested on Linux and Windows. macOS is untested.</li>
       <li>Designed for one local user. Persona/user scopes do not provide multi-tenant authorisation.</li>
       <li>Recall, de-duplication and contradiction detection use heuristics. They do not guarantee complete recall or understanding.</li>
       <li>Encrypted keyword search supports English word-form matching and bounded prefixes, not positional phrase search.</li>
